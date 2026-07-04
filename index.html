@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List</title>
+  <!-- Link to the app stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- App container centers the content on the page -->
+  <main class="app-shell">
+    <section class="todo-card">
+      <!-- Header with app title and description -->
+      <header class="todo-header">
+        <div>
+          <h1>Daily To-Do List</h1>
+          <p>Manage your tasks with add, edit, complete, and delete.</p>
+        </div>'/
+        
+      </header>
+
+      <!-- Task form: submit new tasks here -->
+      <form id="task-form" class="task-form">
+        <input type="text" id="task-input" placeholder="Add a new task..." aria-label="Task description">
+        <button type="submit">Add Task</button>
+      </form>
+
+      <!-- Summary counts for tasks and completed items -->
+      <div class="task-summary">
+        <span id="task-count">0 tasks</span>
+        <span id="completed-count">0 completed</span>
+      </div>
+
+      <!-- Task list renders tasks dynamically with JavaScript -->
+      <ul id="task-list" class="task-list" aria-live="polite"></ul>
+
+      <!-- Hint about browser persistence and hashtag usage -->
+      <p class="hint">Your tasks are saved in your browser. Add hashtags like <code>#work</code> or <code>#shopping</code> in your task description.</p>
+    </section>
+  </main>
+
+  <!-- App logic is loaded after the page HTML -->
+  <script src="script.js"></script>
+</body>
+</html>
